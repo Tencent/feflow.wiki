@@ -140,7 +140,7 @@ Feflow上下文提供了 cmd 对象，所有的命令都需要通过 cmd 进行�
 
 插件开发好并且发布到 npm 或者 tnpm 后，接下来就是插件安装使用了。通过以下命令安装一个插件：
 
-````sh
+```sh
 $ feflow install <package>
 ```
 
