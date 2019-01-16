@@ -1,4 +1,4 @@
-Feflow是一个前端集成开发环境，最新版本是v0.15.1，托管在Github上：[feflow](https://github.com/feflow/feflow)。目前已经在NOW直播、花样直播、花样交友、手Q附近、群视频、群送礼、回音、应用宝、企鹅号等业务广泛使用。有70+ WEB/IOS/Andriod 稳定用户，累计投入生产项目达到240+。
+Feflow是一个前端工作流和规范工具，最新版本是v0.15.1，托管在Github上：[feflow](https://github.com/feflow/feflow)。目前已经在NOW直播、花样直播、花样交友、手Q附近、群视频、群送礼、回音、应用宝、企鹅号等业务广泛使用。有70+ WEB/IOS/Andriod 稳定用户，累计投入生产项目达到240+。
 
 本文将会详细介绍Feflow的技术架构和实现原理。
 
